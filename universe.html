@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Our Little Universe ♡</title>
+<meta name="description" content="Four Doors. Four Worlds. Countless Memories. One Little Universe of Us." />
+<meta property="og:title" content="Our Little Universe ♡" />
+<meta property="og:description" content="Four Doors. Four Worlds. Countless Memories. One Little Universe of Us." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="robots" content="noindex" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/src/css/animations.css" />
+<link rel="stylesheet" href="/src/css/style.css" />
+</head>
+<body>
+
+<div class="intro" id="intro" role="dialog" aria-label="Welcome">
+  <img class="sky" src="./assets/images/sky-clouds.webp" alt="" />
+  <img class="sky near" alt="" />
+  <div class="rays"></div>
+  <canvas id="introFx" aria-hidden="true"></canvas>
+  <div class="vig"></div>
+  <div class="title">
+    <h1 id="introTitle">Our Little Universe ♡</h1>
+  </div>
+  <div class="bloom"></div>
+</div>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="backdrop">
+    <div class="stick">
+    <div class="scene" style="translate:0 0">
+      <img class="tree" src="./assets/images/hero-tree.webp" alt="Magical cherry blossom tree with hanging lanterns, hearts and stars" />
+      <div class="lantern-glow on" id="lanternGlow"></div>
+      <button class="spot" style="left:17.2%;top:18%;height:14%;width:6%;transform-origin:top center;animation:swing 4s ease-in-out infinite" aria-label="Toggle lantern" id="spotLantern"></button>
+      <button class="spot" style="left:26%;top:18.5%;height:9%;width:5%" aria-label="Release hearts" data-burst="heart"></button>
+      <button class="spot" style="left:17%;top:35%;height:7%;width:4%" aria-label="Release hearts" data-burst="heart"></button>
+      <button class="spot" style="left:31.9%;top:22%;height:7%;width:4%" aria-label="Starburst" data-burst="star"></button>
+      <button class="spot" style="left:39%;top:21%;height:7%;width:4%" aria-label="Play our song" id="spotMusic"></button>
+      <button class="spot" style="left:43.6%;top:27%;height:9%;width:5%" aria-label="Open a love quote" id="spotQuote"></button>
+      <button class="spot" style="left:49.6%;top:33%;height:7%;width:4%" aria-label="Starburst" data-burst="star"></button>
+    </div>
+    <div class="shade"></div>
+    <canvas id="heroFx" aria-hidden="true"></canvas>
+    <div class="bursts" id="bursts"></div>
+    </div>
+    </div>
+
+    <header class="top">
+      <span class="brand glow">Our Little Universe ♡</span>
+      <div class="tools">
+        <button class="round glass" id="btnMusic" aria-label="Music">♪</button>
+        <button class="round glass" id="btnStop" aria-label="Stop music" hidden>■</button>
+        <button class="round glass" id="btnQuote" aria-label="Quotes">❝</button>
+      </div>
+    </header>
+
+    <div class="side-col">
+      <div class="timer reveal">
+        <h2 class="glow">Every Second With You</h2>
+        <p class="sub">Our Journey Together</p>
+        <div class="orbit">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <defs><linearGradient id="ringG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe3a8"/><stop offset=".5" stop-color="#ff6fbd"/><stop offset="1" stop-color="#b57bff"/></linearGradient></defs>
+            <circle cx="100" cy="100" r="95" fill="none" stroke="#ffd6ef" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="1 8.95" stroke-linecap="round"/>
+            <circle cx="100" cy="100" r="87" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="3"/>
+            <circle id="arc" cx="100" cy="100" r="87" fill="none" stroke="url(#ringG)" stroke-width="4" stroke-linecap="round" pathLength="1000" stroke-dasharray="1000" stroke-dashoffset="1000" transform="rotate(-90 100 100)" style="filter:drop-shadow(0 0 4px #ff6fbd)"/>
+            <g id="comet"><circle cx="100" cy="13" r="9" fill="#ff8fd0" opacity=".35"/><text x="100" y="18.5" text-anchor="middle" font-size="16" fill="#fff" style="filter:drop-shadow(0 0 4px #ff4fae)">♥</text></g>
+          </svg>
+          <div class="core">
+            <div class="heart">♥</div>
+            <div class="total" id="total"></div>
+            <div class="cap">days of us</div>
+          </div>
+        </div>
+        <div class="cells glass" id="cells"></div>
+        <p class="since" id="since"></p>
+      </div>
+
+      <div class="keepsake env-col reveal">
+        <div class="env-wrap">
+          <span class="bfly" style="left:-.4rem;top:-.6rem"><svg viewBox="0 0 64 52" aria-hidden="true"><g fill="#ff9be6" stroke="#ffe3f8" stroke-width="1.5"><path d="M31 24C24 6 8 0 3 6s2 22 28 21z"/><path d="M33 24C40 6 56 0 61 6s-2 22-28 21z"/><path d="M31 28C16 27 9 36 14 44s16 3 17-16z"/><path d="M33 28c15-1 22 8 17 16s-16 3-17-16z"/></g><path d="M32 18v22M32 19l-5-8M32 19l5-8" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span><span class="bfly" style="right:-.2rem;top:-1.4rem;width:3.1rem;animation-delay:-2.5s"><svg viewBox="0 0 64 52" aria-hidden="true"><g fill="#ff9be6" stroke="#ffe3f8" stroke-width="1.5"><path d="M31 24C24 6 8 0 3 6s2 22 28 21z"/><path d="M33 24C40 6 56 0 61 6s-2 22-28 21z"/><path d="M31 28C16 27 9 36 14 44s16 3 17-16z"/><path d="M33 28c15-1 22 8 17 16s-16 3-17-16z"/></g><path d="M32 18v22M32 19l-5-8M32 19l5-8" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span><span class="bfly" style="left:-.8rem;top:48%;width:2rem;animation-delay:-4.5s"><svg viewBox="0 0 64 52" aria-hidden="true"><g fill="#ff9be6" stroke="#ffe3f8" stroke-width="1.5"><path d="M31 24C24 6 8 0 3 6s2 22 28 21z"/><path d="M33 24C40 6 56 0 61 6s-2 22-28 21z"/><path d="M31 28C16 27 9 36 14 44s16 3 17-16z"/><path d="M33 28c15-1 22 8 17 16s-16 3-17-16z"/></g><path d="M32 18v22M32 19l-5-8M32 19l5-8" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>
+          <button class="env" id="btnEnvelope" aria-label="Open the envelope">
+            <img src="./assets/images/envelope.webp" width="900" height="593" alt="Pink envelope with a ribbon, a heart seal and an Open me tag" />
+          </button>
+        </div>
+      </div>
+
+      <div class="keepsake song-col reveal">
+        <div class="player" id="player">
+          <div class="head">
+            <button class="disc" id="btnPick" aria-label="Choose a song from this device">♫</button>
+            <div class="name" id="songName">Our Song ♡</div>
+          </div>
+          <div class="controls">
+            <button id="btnPrev" aria-label="Previous song"><svg viewBox="0 0 24 24"><path d="M5 4h3v16H5zM20 4v16L9 12z"/></svg></button>
+            <button class="play" id="btnPlay" aria-label="Play"></button>
+            <button id="btnNext" aria-label="Next song"><svg viewBox="0 0 24 24"><path d="M16 4h3v16h-3zM4 4l11 8-11 8z"/></svg></button>
+          </div>
+          <input class="seek" id="seek" type="range" min="0" max="1000" value="0" aria-label="Song position" />
+          <input id="songFile" type="file" accept="audio/*" multiple hidden />
+        </div>
+      </div>
+    </div>
+
+    <div class="cta">
+      <p class="ask glow">Ready to explore our little universe?</p>
+      <button class="btn-magic" id="btnExplore">Move to Our New World →</button>
+      <p class="muted italic">Scroll to discover more…</p>
+      <div class="chev">⌄</div>
+    </div>
+  </section>
+
+  <section class="doors" id="doors">
+    <img class="bg" src="./assets/images/doors-bg.webp" alt="" />
+    <div class="veil"></div>
+    <div class="fx" id="flies2"></div>
+    <div class="inner">
+      <h2>Welcome to Our Little Universe ♡</h2>
+      <p class="lead">Four Doors. Four Worlds. Countless Memories. One Little Universe of Us.</p>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="always">You &amp; Me… Always ♡</p>
+  </section>
+</main>
+
+<script type="module" src="/src/js/universe/main.js"></script>
+</body>
+</html>
