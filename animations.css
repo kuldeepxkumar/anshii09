@@ -1,0 +1,54 @@
+  @keyframes portal-approach{0%{transform:scale(.7);opacity:0}18%{transform:scale(1);opacity:1}55%{transform:scale(1.05)}100%{transform:scale(1.7);opacity:0}}
+  @keyframes portal-ring{0%{transform:scale(.35) rotateX(65deg);opacity:0}25%{opacity:1}100%{transform:scale(1.8) rotateX(0deg);opacity:0}}
+  @keyframes portal-spark{0%{transform:translate(-50%,-50%) scale(0);opacity:0}20%{opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(180deg) scale(.4);opacity:0}}
+  @keyframes portal-light{0%,20%{transform:scale(.6);opacity:0}55%{opacity:1}100%{transform:scale(2.8);opacity:0}}
+  @keyframes portal-door{0%,20%{transform:rotateY(0deg);filter:brightness(1)}35%{transform:rotateY(-8deg);filter:brightness(1.2)}75%{transform:rotateY(-105deg);opacity:1}100%{transform:rotateY(-115deg) translateZ(80px);opacity:0}}
+  @keyframes lv-in{from{opacity:0}to{opacity:1}}
+  @keyframes candy-float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-22px) rotate(10deg)}}
+  @keyframes node-pop{0%{opacity:0;transform:scale(0) rotate(-140deg)}100%{opacity:1;transform:none}}
+  @keyframes ring-out{from{transform:scale(.9);opacity:.9}to{transform:scale(1.7);opacity:0}}
+  @keyframes me-bob{50%{transform:translate(-50%,-.45rem)}}
+  @keyframes trail-draw{to{stroke-dashoffset:0}}
+  @keyframes shake{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+  @keyframes gem-pop{0%{transform:scale(1)}35%{transform:scale(1.3);filter:brightness(1.7)}100%{transform:scale(0) rotate(90deg);opacity:0}}
+  @keyframes gem-sel{50%{transform:scale(1.14);filter:brightness(1.25)}}
+  @keyframes gem-hint{0%,100%{transform:scale(1)}50%{transform:scale(1.18);filter:brightness(1.4) drop-shadow(0 0 .4em #fff)}}
+  @keyframes gem-shuf{0%{transform:scale(0) rotate(-180deg)}100%{transform:none}}
+  @keyframes fl{0%{opacity:0;transform:translate(-50%,0) scale(.6)}20%{opacity:1;transform:translate(-50%,-.6rem) scale(1.15)}100%{opacity:0;transform:translate(-50%,-3rem) scale(1)}}
+  @keyframes star-in{0%{opacity:0;transform:scale(0) rotate(-200deg)}70%{transform:scale(1.35) rotate(10deg)}100%{opacity:1;transform:none}}
+  @keyframes pulse-glow{50%{box-shadow:0 0 50px oklch(0.72 0.22 350 / 80%),0 0 120px oklch(0.72 0.22 350 / 40%)}}
+  @keyframes zoom-sky{0%{transform:scale(1)}100%{transform:scale(1.8);opacity:0}}
+  @keyframes drift{50%{transform:translate3d(20px,-10px,0)}}
+  @keyframes fall{0%{transform:translate3d(0,-10vh,0) rotate(0);opacity:0}10%{opacity:1}100%{transform:translate3d(var(--dx,60px),110vh,0) rotate(540deg);opacity:.2}}
+  @keyframes float-y{50%{transform:translateY(-12px)}}
+  @keyframes swing{0%,100%{transform:translate(-50%,-50%) rotate(-5deg)}50%{transform:translate(-50%,-50%) rotate(5deg)}}
+  @keyframes twinkle{50%{opacity:.2;transform:scale(.6)}}
+  @keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--bx),var(--by)) scale(.2);opacity:0}}
+  @keyframes spin-slow{to{transform:translate(-50%,-50%) rotateX(70deg) rotate(360deg)}}
+  @keyframes rise{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-140px);opacity:0}}
+  @keyframes flutter{0%,100%{transform:translate(0,0) scaleX(1)}25%{transform:translate(15px,-20px) scaleX(.4)}50%{transform:translate(30px,-5px) scaleX(1)}75%{transform:translate(10px,10px) scaleX(.4)}}
+  @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}}
+  @keyframes tick{0%{transform:translateY(-40%);opacity:0}100%{transform:translateY(0);opacity:1}}
+  @keyframes eq{50%{transform:scaleY(.3)}}
+  @keyframes open-door{0%{transform:rotateY(0)}100%{transform:rotateY(-100deg);opacity:.6}}
+  @keyframes flash{0%,60%{opacity:0}100%{opacity:1}}
+  @keyframes halo{50%{opacity:.55;transform:scale(1.08)}}
+  @keyframes wing{50%{transform:scaleX(.55)}}
+  @keyframes bfly-path{33%{transform:translate(10px,-14px) rotate(8deg)}66%{transform:translate(-8px,-6px) rotate(-8deg)}}
+  @keyframes sky-fly{from{transform:scale(1)}to{transform:scale(2.3)}}
+  @keyframes sky-pass{0%{transform:scale(1);opacity:0}35%{opacity:.8}100%{transform:scale(2.6);opacity:0}}
+  @keyframes turn{to{transform:rotate(360deg)}}
+  @keyframes letter{0%{opacity:0;transform:translateY(14px) scale(1.15);filter:blur(10px)}100%{opacity:1;transform:none;filter:blur(0)}}
+  @keyframes title-fly{0%{transform:scale(.94)}70%{transform:scale(1.02);opacity:1}100%{transform:scale(1.12);opacity:0}}
+  @keyframes rise-in{0%{opacity:0;transform:translateY(18px)}100%{opacity:1;transform:none}}
+  @keyframes breathe{50%{transform:scale(1.035)}}
+  @keyframes roll-in{0%{transform:translateY(100%);opacity:0}100%{transform:none;opacity:1}}
+  @keyframes roll-out{0%{transform:none;opacity:1}100%{transform:translateY(-100%);opacity:0}}
+  @keyframes lib-petal-fall{
+    0%{transform:translate3d(0,-10px,0) rotate(0deg);opacity:0}
+    10%{opacity:.7}
+    90%{opacity:.55}
+    100%{transform:translate3d(var(--dx,60px),110vh,0) rotate(340deg);opacity:0}
+  }
+  @keyframes lib-twinkle{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:.95;transform:scale(1.3)}}
+  @keyframes lib-flicker{0%{opacity:.7;transform:scale(.96)}100%{opacity:1;transform:scale(1.06)}}
